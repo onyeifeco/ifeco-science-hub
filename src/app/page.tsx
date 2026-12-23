@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
 import { JSS_CLASSES, SSS_CLASSES } from "@/data/classes";
+import { assetPath } from "@/lib/assets";
 import {
   getAllExamGuides,
   getAllStudyNotes,
@@ -102,7 +103,7 @@ export default function HomePage() {
             <figure className="overflow-hidden rounded-2xl border border-border bg-surface shadow-[0_14px_40px_rgba(11,77,62,0.09)]">
               <div className="relative aspect-[4/3] w-full">
                 <Image
-                  src="/images/hero-students.jpg"
+                  src={assetPath("/images/hero-students.jpg")}
                   alt="Nigerian secondary school students studying science with a microscope and notebooks"
                   fill
                   priority
@@ -165,7 +166,7 @@ export default function HomePage() {
           <div className="overflow-hidden rounded-2xl border border-border bg-surface">
             <div className="relative h-52 w-full sm:h-60">
               <Image
-                src="/images/library-study.jpg"
+                src={assetPath("/images/library-study.jpg")}
                 alt="Sunlit school library reading desk prepared for junior secondary studies"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -207,7 +208,7 @@ export default function HomePage() {
           <div className="overflow-hidden rounded-2xl border border-border bg-surface">
             <div className="relative h-52 w-full sm:h-60">
               <Image
-                src="/images/science-lab.jpg"
+                src={assetPath("/images/science-lab.jpg")}
                 alt="Clean secondary school science laboratory bench with flasks and glass prism"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -382,7 +383,7 @@ export default function HomePage() {
               <div className="mt-6 overflow-hidden rounded-2xl border border-white/15">
                 <div className="relative aspect-[16/10] w-full">
                   <Image
-                    src="/images/exam-revision.jpg"
+                    src={assetPath("/images/exam-revision.jpg")}
                     alt="Organized exam revision desk with textbooks, graph notes, and scientific calculator"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"

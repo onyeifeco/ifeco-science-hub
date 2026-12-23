@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { assetPath } from "@/lib/assets";
 import { getAllExamGuides } from "@/lib/curriculum";
 
 export const metadata: Metadata = {
@@ -76,7 +77,7 @@ export default function ExamsPage() {
         <section className="mt-14 overflow-hidden rounded-3xl border border-border bg-surface lg:grid lg:grid-cols-12">
           <div className="relative min-h-[240px] lg:col-span-5">
             <Image
-              src="/images/exam-revision.jpg"
+              src={assetPath("/images/exam-revision.jpg")}
               alt="Prepared study table with neatly stacked textbooks and parabolic graph notes"
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"

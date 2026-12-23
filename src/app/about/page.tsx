@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, Compass, Phone, Sparkles } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { FUTURE_ROADMAP, SITE_CONFIG } from "@/config/site";
+import { assetPath } from "@/lib/assets";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -27,7 +28,7 @@ export default function AboutPage() {
             <div className="overflow-hidden rounded-2xl border border-border bg-surface">
               <div className="relative aspect-[4/3] w-full">
                 <Image
-                  src="/images/science-lab.jpg"
+                  src={assetPath("/images/science-lab.jpg")}
                   alt="Modern science bench representing IFECO Science Hub academic focus"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
